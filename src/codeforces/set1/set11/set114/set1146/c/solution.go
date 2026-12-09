@@ -2,91 +2,104 @@ package main
 
 import (
 	"bufio"
-	"bytes"
 	"fmt"
 	"os"
 )
 
 func main() {
 	reader := bufio.NewReader(os.Stdin)
+	writer := bufio.NewWriter(os.Stdout)
+	defer writer.Flush()
 
 	tc := readNum(reader)
-
-	for tc > 0 {
-		tc--
-		n := readNum(reader)
-
-		ask := func(a []int, b []int) int {
-			var buf bytes.Buffer
-			buf.WriteString(fmt.Sprintf("%d %d", len(a), len(b)))
-			for _, x := range a {
-				buf.WriteString(fmt.Sprintf(" %d", x))
-			}
-			for _, x := range b {
-				buf.WriteString(fmt.Sprintf(" %d", x))
-			}
-			buf.WriteByte('\n')
-			fmt.Print(buf.String())
-			return readNum(reader)
-		}
-
-		res := solve(n, ask)
-		fmt.Printf("-1 %d\n", res)
+	for range tc {
+		drive(reader, writer)
 	}
 }
 
-func readInt(bytes []byte, from int, val *int) int {
+func drive(reader *bufio.Reader, writer *bufio.Writer) {
+	n := readNum(reader)
+	if n == -1 {
+		os.Exit(0)
+	}
+	ask := func(a []int, b []int) int {
+		fmt.Fprintf(writer, "%d %d", len(a), len(b))
+		for _, x := range a {
+			fmt.Fprintf(writer, " %d", x)
+		}
+		for _, x := range b {
+			fmt.Fprintf(writer, " %d", x)
+		}
+		fmt.Fprintln(writer)
+		writer.Flush()
+		res := readNum(reader)
+		if res == -1 {
+			os.Exit(0)
+		}
+		return res
+	}
+	fmt.Fprintf(writer, "-1 %d\n", solve(n, ask))
+	writer.Flush()
+}
+
+func readInt(bs []byte, from int, val *int) int {
 	i := from
 	sign := 1
-	if bytes[i] == '-' {
+	if bs[i] == '-' {
 		sign = -1
 		i++
 	}
 	tmp := 0
-	for i < len(bytes) && bytes[i] >= '0' && bytes[i] <= '9' {
-		tmp = tmp*10 + int(bytes[i]-'0')
+	for i < len(bs) && bs[i] >= '0' && bs[i] <= '9' {
+		tmp = tmp*10 + int(bs[i]-'0')
 		i++
 	}
 	*val = tmp * sign
 	return i
 }
 
-func readNum(reader *bufio.Reader) (a int) {
-	bs, _ := reader.ReadBytes('\n')
-	readInt(bs, 0, &a)
-	return
-}
-
-func readTwoNums(reader *bufio.Reader) (a int, b int) {
-	res := readNNums(reader, 2)
-	a, b = res[0], res[1]
-	return
-}
-
-func readThreeNums(reader *bufio.Reader) (a int, b int, c int) {
-	res := readNNums(reader, 3)
-	a, b, c = res[0], res[1], res[2]
-	return
-}
-
-func readNNums(reader *bufio.Reader, n int) []int {
-	res := make([]int, n)
-	x := 0
-	bs, _ := reader.ReadBytes('\n')
-	for i := 0; i < n; i++ {
-		for x < len(bs) && (bs[x] < '0' || bs[x] > '9') && bs[x] != '-' {
-			x++
-		}
-		x = readInt(bs, x, &res[i])
+func readNum(reader *bufio.Reader) int {
+	bs, err := reader.ReadBytes('\n')
+	if err != nil && len(bs) == 0 {
+		os.Exit(0)
 	}
-	return res
+	var a int
+	readInt(bs, 0, &a)
+	return a
 }
 
+// 任意点的最远点是直径的一个端点。从 1 二分出那个端点，再问它到其余点的最大距离。
 func solve(n int, ask func([]int, []int) int) int {
+	var todo []int
+	for i := 2; i <= n; i++ {
+		todo = append(todo, i)
+	}
+	res := ask([]int{1}, todo)
+	for len(todo) > 1 {
+		mid := len(todo) / 2
+		half := todo[:mid]
+		tmp := ask([]int{1}, half)
+		if tmp == res {
+			todo = half
+		} else {
+			todo = todo[mid:]
+		}
+	}
+	w := todo[0]
+	todo = todo[:0]
+	for i := 1; i <= n; i++ {
+		if i != w {
+			todo = append(todo, i)
+		}
+	}
+	return ask([]int{w}, todo)
+}
+
+func solve1(n int, ask func([]int, []int) int) int {
 	var res int
 
 	for c := 0; c < 9; c++ {
-		// 最远的两个点，它们的编号，必然是会相差的
+		// 直径两端的编号至少有一个二进制位不同，按该位划分就能问到直径。
 		var a []int
 		var b []int
 		for i := 0; i < n; i++ {
