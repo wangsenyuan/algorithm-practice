@@ -1,7 +1,8 @@
 # Learning Timeline
 
-<!-- through-commit: a0014cb4d070ab42b87c2a50ddbd6b99aecb8ea2 -->
+<!-- through-commit: 0e6f2e35d68a48767ccf48f51f8fc6c210e0cc39 -->
 
+- [2026-12-23](2026-12-23.md)
 - [2026-12-17](2026-12-17.md)
 - [2026-12-16](2026-12-16.md)
 - [2026-12-14](2026-12-14.md)
