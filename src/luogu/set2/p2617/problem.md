@@ -60,7 +60,3 @@ The initial sequence is `{3, 2, 1, 4, 7}`.
 - For 50% of tests, `1 <= n, m <= 10^4`
 - For all tests, `1 <= n, m <= 10^5`, `1 <= l <= r <= n`, `1 <= k <= r - l + 1`,
   `1 <= x <= n`, and `0 <= a_i, y <= 10^9`
-
-## Status
-
-I/O and the official sample are in place. `solve` is left as a TODO.

@@ -123,7 +123,3 @@ The strings are already equal.
 ```text
 3
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

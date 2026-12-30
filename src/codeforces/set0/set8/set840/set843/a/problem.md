@@ -73,7 +73,3 @@ Sorting `{3, 1}` gives `1 2 3 6 5 4`. The singleton `2` stays put. Sorting `{6, 
 ```
 
 One subsequence containing every index is optimal here.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

@@ -77,7 +77,3 @@ The price never rises, so he keeps the original `10` bourles.
 ```
 
 Buy five dollars on day 2 at price `2` and sell them on day 3 at price `3`.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

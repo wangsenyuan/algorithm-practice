@@ -50,7 +50,3 @@ Output
 1
 1
 ```
-
-## Status
-
-The I/O and sample tests are in place. `solve` is left as a TODO.

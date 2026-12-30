@@ -68,7 +68,3 @@ For each test case, print the maximum sum.
 In the first test case every prefix has MEX `1` and maximum `0`, so the sum is `5`.
 
 In the third test case, rearranging into `[0, 1, 1, 1, 1]` gives `(1+0) + (2+1) + (2+1) + (2+1) + (2+1) = 13`.
-
-## Status
-
-I/O and official sample cases are in place. `solve` is left as a TODO.

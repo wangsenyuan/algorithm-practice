@@ -72,7 +72,3 @@ ABBCC
 ```
 
 One possible output is shown. Any valid assignment is accepted.
-
-## Status
-
-I/O and official sample cases are in place. `solve` is left as a TODO.

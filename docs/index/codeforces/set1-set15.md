@@ -70,6 +70,7 @@
 | [`src/codeforces/set1/set15/set153/set1538/f`](../../../src/codeforces/set1/set15/set153/set1538/f) | [problem.md](../../../src/codeforces/set1/set15/set153/set1538/f/problem.md) |
 | [`src/codeforces/set1/set15/set153/set1538/g`](../../../src/codeforces/set1/set15/set153/set1538/g) | [problem.md](../../../src/codeforces/set1/set15/set153/set1538/g/problem.md) |
 | [`src/codeforces/set1/set15/set153/set1539/d`](../../../src/codeforces/set1/set15/set153/set1539/d) | [problem.md](../../../src/codeforces/set1/set15/set153/set1539/d/problem.md) |
+| [`src/codeforces/set1/set15/set154/set1540/a`](../../../src/codeforces/set1/set15/set154/set1540/a) | [problem.md](../../../src/codeforces/set1/set15/set154/set1540/a/problem.md) |
 | [`src/codeforces/set1/set15/set154/set1541/b`](../../../src/codeforces/set1/set15/set154/set1541/b) |  |
 | [`src/codeforces/set1/set15/set154/set1542/a`](../../../src/codeforces/set1/set15/set154/set1542/a) |  |
 | [`src/codeforces/set1/set15/set154/set1542/b`](../../../src/codeforces/set1/set15/set154/set1542/b) |  |
@@ -84,9 +85,11 @@
 | [`src/codeforces/set1/set15/set154/set1547/e`](../../../src/codeforces/set1/set15/set154/set1547/e) | [problem.md](../../../src/codeforces/set1/set15/set154/set1547/e/problem.md) |
 | [`src/codeforces/set1/set15/set154/set1547/f`](../../../src/codeforces/set1/set15/set154/set1547/f) | [problem.md](../../../src/codeforces/set1/set15/set154/set1547/f/problem.md) |
 | [`src/codeforces/set1/set15/set154/set1547/g`](../../../src/codeforces/set1/set15/set154/set1547/g) | [problem.md](../../../src/codeforces/set1/set15/set154/set1547/g/problem.md) |
+| [`src/codeforces/set1/set15/set154/set1548/a`](../../../src/codeforces/set1/set15/set154/set1548/a) | [problem.md](../../../src/codeforces/set1/set15/set154/set1548/a/problem.md) |
 | [`src/codeforces/set1/set15/set154/set1548/b`](../../../src/codeforces/set1/set15/set154/set1548/b) | [problem.md](../../../src/codeforces/set1/set15/set154/set1548/b/problem.md) |
 | [`src/codeforces/set1/set15/set155/set1550/c`](../../../src/codeforces/set1/set15/set155/set1550/c) | [problem.md](../../../src/codeforces/set1/set15/set155/set1550/c/problem.md) |
 | [`src/codeforces/set1/set15/set155/set1551/a`](../../../src/codeforces/set1/set15/set155/set1551/a) |  |
+| [`src/codeforces/set1/set15/set155/set1551/b2`](../../../src/codeforces/set1/set15/set155/set1551/b2) | [problem.md](../../../src/codeforces/set1/set15/set155/set1551/b2/problem.md) |
 | [`src/codeforces/set1/set15/set155/set1551/c`](../../../src/codeforces/set1/set15/set155/set1551/c) | [problem.md](../../../src/codeforces/set1/set15/set155/set1551/c/problem.md) |
 | [`src/codeforces/set1/set15/set155/set1551/d1`](../../../src/codeforces/set1/set15/set155/set1551/d1) | [problem.md](../../../src/codeforces/set1/set15/set155/set1551/d1/problem.md) |
 | [`src/codeforces/set1/set15/set155/set1551/d2`](../../../src/codeforces/set1/set15/set155/set1551/d2) |  |
@@ -123,6 +126,7 @@
 | [`src/codeforces/set1/set15/set156/set1569/c`](../../../src/codeforces/set1/set15/set156/set1569/c) | [problem.md](../../../src/codeforces/set1/set15/set156/set1569/c/problem.md) |
 | [`src/codeforces/set1/set15/set156/set1569/d`](../../../src/codeforces/set1/set15/set156/set1569/d) | [problem.md](../../../src/codeforces/set1/set15/set156/set1569/d/problem.md) |
 | [`src/codeforces/set1/set15/set157/set1572/a`](../../../src/codeforces/set1/set15/set157/set1572/a) | [problem.md](../../../src/codeforces/set1/set15/set157/set1572/a/problem.md) |
+| [`src/codeforces/set1/set15/set157/set1573/b`](../../../src/codeforces/set1/set15/set157/set1573/b) | [problem.md](../../../src/codeforces/set1/set15/set157/set1573/b/problem.md) |
 | [`src/codeforces/set1/set15/set157/set1574/d`](../../../src/codeforces/set1/set15/set157/set1574/d) | [problem.md](../../../src/codeforces/set1/set15/set157/set1574/d/problem.md) |
 | [`src/codeforces/set1/set15/set157/set1575/d`](../../../src/codeforces/set1/set15/set157/set1575/d) | [problem.md](../../../src/codeforces/set1/set15/set157/set1575/d/problem.md) |
 | [`src/codeforces/set1/set15/set157/set1575/h`](../../../src/codeforces/set1/set15/set157/set1575/h) | [problem.md](../../../src/codeforces/set1/set15/set157/set1575/h/problem.md) |
@@ -130,6 +134,7 @@
 | [`src/codeforces/set1/set15/set157/set1575/l`](../../../src/codeforces/set1/set15/set157/set1575/l) | [problem.md](../../../src/codeforces/set1/set15/set157/set1575/l/problem.md) |
 | [`src/codeforces/set1/set15/set157/set1578/h`](../../../src/codeforces/set1/set15/set157/set1578/h) | [problem.md](../../../src/codeforces/set1/set15/set157/set1578/h/problem.md) |
 | [`src/codeforces/set1/set15/set157/set1579/c`](../../../src/codeforces/set1/set15/set157/set1579/c) | [problem.md](../../../src/codeforces/set1/set15/set157/set1579/c/problem.md) |
+| [`src/codeforces/set1/set15/set157/set1579/d`](../../../src/codeforces/set1/set15/set157/set1579/d) | [problem.md](../../../src/codeforces/set1/set15/set157/set1579/d/problem.md) |
 | [`src/codeforces/set1/set15/set157/set1579/e2`](../../../src/codeforces/set1/set15/set157/set1579/e2) | [problem.md](../../../src/codeforces/set1/set15/set157/set1579/e2/problem.md) |
 | [`src/codeforces/set1/set15/set157/set1579/f`](../../../src/codeforces/set1/set15/set157/set1579/f) | [problem.md](../../../src/codeforces/set1/set15/set157/set1579/f/problem.md) |
 | [`src/codeforces/set1/set15/set157/set1579/g`](../../../src/codeforces/set1/set15/set157/set1579/g) | [problem.md](../../../src/codeforces/set1/set15/set157/set1579/g/problem.md) |

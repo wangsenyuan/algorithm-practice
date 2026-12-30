@@ -69,7 +69,3 @@ problems
 ```
 
 In the first test case, one possible answer is `aeren`, `ari`, `arousal`, `around`, `ari`. The consecutive prefix lengths are `1`, `2`, `4`, `2`.
-
-## Status
-
-I/O and official sample cases are in place. `solve` is left as a TODO.

@@ -58,7 +58,3 @@ Print `n` lines. Line `d + 1` is the number of indices `i` with `f(i) = d`.
 ## Constraints
 
 For all tests, `1 <= n <= 10^5` and `1 <= a_i, b_i, c_i <= k <= 2 * 10^5`.
-
-## Status
-
-I/O and the official sample are in place. `solve` is left as a TODO.

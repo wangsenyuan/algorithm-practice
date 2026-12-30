@@ -78,6 +78,6 @@ banana
 -1
 ```
 
-## Status
+## Notes
 
-I/O and the official samples are in place. `solve` is left as a TODO. Any sheet that achieves the minimum number of sheets is accepted.
+Any sheet that achieves the minimum number of sheets is accepted.

@@ -54,7 +54,3 @@ The only answer is `! 1 2 1`.
 Hidden edges: `(1, 2), (1, 3), (1, 4)`.
 
 The diameter has length `2`. Any two leaves are valid, including `! 4 2 2` and `! 3 4 2`.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

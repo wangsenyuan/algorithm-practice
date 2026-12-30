@@ -89,7 +89,3 @@ Every element is `1` and `k = 3`. The suitable lengths are `6` and `9`: four sub
 ```
 
 The only subarray longer than `3` is the whole array. Its sum is `22`, which is not divisible by `3`.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

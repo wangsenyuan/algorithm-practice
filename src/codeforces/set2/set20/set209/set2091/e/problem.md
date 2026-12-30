@@ -87,7 +87,3 @@ For each test case, print the number of interesting pairs.
 ```text
 24317
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

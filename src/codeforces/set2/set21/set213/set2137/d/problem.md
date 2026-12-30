@@ -81,6 +81,6 @@ No array matches `b`.
 2 2 2 2 2 2
 ```
 
-## Status
+## Notes
 
-I/O and the official samples are in place. `solve` is left as a TODO. A nil result prints `-1`. The tests accept any array whose frequencies match `b`.
+A nil result prints `-1`. The tests accept any array whose frequencies match `b`.

@@ -70,7 +70,3 @@ Infinity
 ```
 
 Infinitely many lines pass through the origin.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

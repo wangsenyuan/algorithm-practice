@@ -94,7 +94,3 @@ Employee 1 can learn language 2, and employee 8 can learn language 4.
 ```
 
 Employee 2 must learn language 2.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

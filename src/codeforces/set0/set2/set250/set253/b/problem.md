@@ -63,7 +63,3 @@ Erase `8` and `7`. The remaining values are `4 5 3 3`, so the maximum is `5` and
 ```
 
 The maximum is `4` and the minimum is `2`, and `4 ≤ 2·2`.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

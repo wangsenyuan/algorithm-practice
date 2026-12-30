@@ -35,7 +35,3 @@ Input
 Output
 3
 ```
-
-## Status
-
-The I/O and sample test are in place. `solve` is left as a TODO.

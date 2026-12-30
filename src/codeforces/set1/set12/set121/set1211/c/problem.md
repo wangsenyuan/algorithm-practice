@@ -99,7 +99,3 @@ Eat `3`, `1`, and `3` portions. The cost is `3·6 + 1·4 + 3·3 = 31`.
 ```text
 35
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

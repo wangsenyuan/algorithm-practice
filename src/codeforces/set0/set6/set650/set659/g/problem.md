@@ -63,7 +63,3 @@ Print the remainder after dividing the number of valid cuts by `1 000 000 007`.
 From the first fence it is impossible to cut exactly one piece and leave a good fence (every board has height 1, so any cut would drop a height to 0).
 
 The second sample has 13 distinct remaining fences after a valid connected top cut.
-
-## Status
-
-I/O and official samples are in place. `solve` is left as a TODO.

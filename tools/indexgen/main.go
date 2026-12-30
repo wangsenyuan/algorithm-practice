@@ -152,6 +152,7 @@ func renderIndexHome(index RepoIndex) string {
 	}
 	buf.WriteString("\n## Learning Timeline\n\n")
 	buf.WriteString("- [Learning timeline](../timeline/README.md)\n")
+	buf.WriteString("- [Algorithm index](../algorithms.md)\n")
 	buf.WriteString("\nRegenerate with:\n\n")
 	buf.WriteString("```bash\n")
 	buf.WriteString("go run ./tools/indexgen\n")

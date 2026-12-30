@@ -67,7 +67,3 @@ Print `fights winner`, or `-1`.
 ```text
 -1
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

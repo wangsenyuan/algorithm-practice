@@ -79,7 +79,3 @@ Print one integer, the minimum number of squares to recolor.
 ```text
 2
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

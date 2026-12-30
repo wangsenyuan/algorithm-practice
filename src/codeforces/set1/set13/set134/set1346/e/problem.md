@@ -104,7 +104,3 @@ Print `n` integers. The `i`-th integer is the minimum number of faked swaps that
 ```text
 -1 1 1 1 2 1 0
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

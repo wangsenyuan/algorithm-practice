@@ -67,7 +67,3 @@ Let `sum x` be the total of every `x` in operation `1`.
 - operation `4` is only asked when the queue is non-empty
 
 Some test points omit operation `2`, `3`, or `4`.
-
-## Status
-
-I/O and the official sample are in place. `solve` is left as a TODO.

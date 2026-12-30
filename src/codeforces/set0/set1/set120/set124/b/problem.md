@@ -81,7 +81,3 @@ Print one integer: the minimum possible difference between the largest and the s
 In the first sample, the digit order `(3, 1, 4, 2)` turns the second and fourth numbers into `5237` and `2537`.
 
 In the second sample, swapping the first and second digits produces `100`, `99`, and `102`.
-
-## Status
-
-I/O and official sample cases are in place. `solve` is left as a TODO.

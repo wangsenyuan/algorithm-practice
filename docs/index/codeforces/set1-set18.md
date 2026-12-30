@@ -189,6 +189,7 @@
 | [`src/codeforces/set1/set18/set186/set1864/d`](../../../src/codeforces/set1/set18/set186/set1864/d) | [problem.md](../../../src/codeforces/set1/set18/set186/set1864/d/problem.md) |
 | [`src/codeforces/set1/set18/set186/set1864/e`](../../../src/codeforces/set1/set18/set186/set1864/e) | [problem.md](../../../src/codeforces/set1/set18/set186/set1864/e/problem.md) |
 | [`src/codeforces/set1/set18/set186/set1864/f`](../../../src/codeforces/set1/set18/set186/set1864/f) | [problem.md](../../../src/codeforces/set1/set18/set186/set1864/f/problem.md) |
+| [`src/codeforces/set1/set18/set186/set1866/b`](../../../src/codeforces/set1/set18/set186/set1866/b) | [problem.md](../../../src/codeforces/set1/set18/set186/set1866/b/problem.md) |
 | [`src/codeforces/set1/set18/set186/set1866/c`](../../../src/codeforces/set1/set18/set186/set1866/c) | [problem.md](../../../src/codeforces/set1/set18/set186/set1866/c/problem.md) |
 | [`src/codeforces/set1/set18/set186/set1866/d`](../../../src/codeforces/set1/set18/set186/set1866/d) | [problem.md](../../../src/codeforces/set1/set18/set186/set1866/d/problem.md) |
 | [`src/codeforces/set1/set18/set186/set1866/g`](../../../src/codeforces/set1/set18/set186/set1866/g) |  |

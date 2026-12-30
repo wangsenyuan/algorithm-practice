@@ -58,7 +58,3 @@ Print `n` integers. The `i`-th integer is the number of users who know the news 
 ```
 
 Users `2`, `5`, and `4` share a group, and user `1` shares a group with user `2`, so `{1, 2, 4, 5}` has size `4`. User `3` is alone. Users `6` and `7` form a component of size `2`.
-
-## Status
-
-I/O and the official sample are in place. `solve` is left as a TODO.

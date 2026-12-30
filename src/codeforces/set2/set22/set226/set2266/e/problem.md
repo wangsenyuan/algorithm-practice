@@ -60,7 +60,3 @@ Output
 1
 0
 ```
-
-## Status
-
-`solve` is intentionally TODO.

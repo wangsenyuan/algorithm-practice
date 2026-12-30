@@ -73,7 +73,3 @@ a,"t,"c,"o,"d,"e,"r,
 ```text
 a."t,"c."o,"d."e,"r.
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

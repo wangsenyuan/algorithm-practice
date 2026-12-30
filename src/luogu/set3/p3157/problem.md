@@ -62,7 +62,3 @@ Sequences just before each deletion:
 ## Constraints
 
 For all tests, `1 <= n <= 10^5` and `1 <= m <= 5 * 10^4`.
-
-## Status
-
-I/O and the official sample are in place. `solve` is left as a TODO.

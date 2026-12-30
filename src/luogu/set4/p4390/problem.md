@@ -64,7 +64,3 @@ For all tests:
 - `0 < a <= 10000`
 - at most `160000` commands of type `1`
 - at most `10000` commands of type `2`
-
-## Status
-
-I/O and the official sample are in place. `solve` is left as a TODO.

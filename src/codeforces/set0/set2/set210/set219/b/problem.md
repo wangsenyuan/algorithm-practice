@@ -56,7 +56,3 @@ Print the chosen price.
 ```text
 27189
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

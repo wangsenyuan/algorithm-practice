@@ -62,7 +62,3 @@ The semicircle from `0` to `10` crosses the semicircle from `5` to `15`.
 ```text
 no
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

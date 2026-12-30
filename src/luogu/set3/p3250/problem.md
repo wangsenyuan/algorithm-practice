@@ -110,7 +110,3 @@ at time `t`.
 - `2 <= n <= 10^5`
 - `1 <= m <= 2 * 10^5`
 - All other input values are at most `10^9`
-
-## Status
-
-I/O and the official sample are in place. `solve` is left as a TODO.

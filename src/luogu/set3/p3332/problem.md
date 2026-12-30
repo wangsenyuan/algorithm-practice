@@ -62,7 +62,3 @@ For each type-`2` operation, print one integer on its own line.
 - `1 <= l <= r <= n`
 - For type-`1` operations, `|c| <= n`
 - For type-`2` operations, `1 <= k < 2^63`, and the k-th largest number exists
-
-## Status
-
-I/O and the official sample are in place. `solve` is left as a TODO.

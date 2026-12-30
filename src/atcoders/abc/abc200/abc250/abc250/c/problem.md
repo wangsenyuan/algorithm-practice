@@ -46,8 +46,3 @@ Input
 Output
 1 2 3 5 4
 ```
-
-## Status
-
-`solve` is intentionally left as a TODO. The tests preserve the three official
-cases and are skipped until an implementation is added.

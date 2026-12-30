@@ -88,7 +88,3 @@ Buy 3 items and take the other 2 for free. He pays 150.
 ```
 
 Each use of the discount pays for 1 item and takes at most 2 free items of equal price, so the seven items cost 3.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

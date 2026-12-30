@@ -74,7 +74,3 @@ In the first test case:
 - `i = 4`, `a = [1, 2, 4]`. Since `a` is still good, we do not need to perform any operations.
 
 In the fourth test case, `a` will remain good no matter what element we remove, so the answer for each index is `0`.
-
-## Status
-
-I/O and official sample cases are in place. `solve` is left as a TODO.

@@ -110,5 +110,3 @@ need tree
 ### 样例说明
 
 样例 3 中，先用后缀自动机删掉 `both` 的首字符得到 `oth`，再用后缀数组做两次交换得到 `hot`。
-
-I/O and the official samples are in place. `solve` is left as a TODO.

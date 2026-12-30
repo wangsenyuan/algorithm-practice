@@ -85,7 +85,3 @@ B
 ```
 
 Bob flips nothing.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

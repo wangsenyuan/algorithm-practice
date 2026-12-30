@@ -85,7 +85,3 @@ Print `n` integers, `c_1` through `c_n`.
 ```text
 0 6 7 6 0 2 0 5 4 5 5
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

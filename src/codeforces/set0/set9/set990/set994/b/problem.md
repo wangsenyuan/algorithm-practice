@@ -83,7 +83,3 @@ The first knight is the weakest and keeps his `1` coin. The second knight kills 
 ```text
 3
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

@@ -61,7 +61,3 @@ helloworld
 ```text
 0
 ```
-
-## Status
-
-I/O and official sample cases are in place. `solve` is left as a TODO.

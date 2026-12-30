@@ -50,8 +50,3 @@ Output
 3
 1
 ```
-
-## Status
-
-`solve` is intentionally TODO. The sample tests are retained and skipped until
-the algorithm is implemented.

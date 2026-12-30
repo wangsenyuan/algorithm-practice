@@ -78,7 +78,3 @@ Igor takes the first two papers, sum `4`. One paper remains, and Zhenya would ne
 ```text
 -13
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

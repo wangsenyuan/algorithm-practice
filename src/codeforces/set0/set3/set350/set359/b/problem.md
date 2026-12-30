@@ -81,6 +81,6 @@ Print `2n` integers, the permutation.
 
 The paired absolute values sum to `12`, and the absolute value of the signed sum is also `12`.
 
-## Status
+## Notes
 
-I/O and the official samples are in place. `solve` is left as a TODO. The tests accept any permutation that satisfies the equation.
+The tests accept any permutation that satisfies the equation.

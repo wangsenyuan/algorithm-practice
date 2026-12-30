@@ -20,3 +20,6 @@ src/sourcegraph.com/
 .claude/settings.local.json
 .worktrees/
 .playwright-mcp/
+
+.DS_Store
+__pycache__/

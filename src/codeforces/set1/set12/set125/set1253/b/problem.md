@@ -100,7 +100,3 @@ One valid split is a day of length `2` followed by a day of length `6`. Other va
 ```text
 -1
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

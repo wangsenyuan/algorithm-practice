@@ -75,7 +75,3 @@ The feed is `[1, 2, 3]`, then `[1, 3, 2]`, `[1, 2, 3]`, `[1, 2, 3]`, `[1, 3, 2]`
 9 9
 10 10
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

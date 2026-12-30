@@ -91,7 +91,3 @@ Each color is used once, so the gcd condition holds.
 11
 4 7 8 10 7 3 10 7 7 8 3 1 1 5 5 9 2 2 3 3 4 11 6
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

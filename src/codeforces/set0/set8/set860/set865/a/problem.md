@@ -74,7 +74,3 @@ There are 18 ways to make 30 with denominations 1, 5, 10, and 25. Any other vali
 183 4
 6 5 2 139
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

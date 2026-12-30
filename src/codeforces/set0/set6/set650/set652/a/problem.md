@@ -93,7 +93,3 @@ At 10 pm on day 0 the caterpillar is at height 26. At 10 am the next day it has 
 ```
 
 The caterpillar slips below the ground, then reaches the apple on the next day.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

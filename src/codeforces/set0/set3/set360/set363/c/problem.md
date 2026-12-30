@@ -62,6 +62,6 @@ woooooow
 woow
 ```
 
-## Status
+## Notes
 
-I/O and the official samples are in place. `solve` is left as a TODO. Any shortest typo-free word is accepted.
+Any shortest typo-free word is accepted.

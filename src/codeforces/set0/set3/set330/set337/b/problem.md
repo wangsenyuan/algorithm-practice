@@ -59,7 +59,3 @@ The screen is square and the movie is `3:2`. Matching the widths leaves the movi
 ```
 
 The screen is `4:3` and the movie is square. Matching the heights leaves the movie covering `3/4` of the width.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

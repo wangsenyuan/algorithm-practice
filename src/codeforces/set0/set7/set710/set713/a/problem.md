@@ -94,7 +94,3 @@ The five patterns match, in order: `1` and `241`; `361`; `101` and `361`; `361`;
 ```text
 1
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

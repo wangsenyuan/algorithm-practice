@@ -86,7 +86,3 @@ Every triad has love `0`.
 ```text
 5
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

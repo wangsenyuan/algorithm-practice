@@ -62,7 +62,3 @@ Input
 Output
 1167
 ```
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

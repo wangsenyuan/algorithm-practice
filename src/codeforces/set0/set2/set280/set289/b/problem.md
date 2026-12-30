@@ -65,7 +65,3 @@ One optimal target is `4`: `(2→4)` costs 1, `(6→4)` costs 1, `(8→4)` costs
 ```
 
 `6` and `7` differ by 1, which is not a multiple of `d = 7`.
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.

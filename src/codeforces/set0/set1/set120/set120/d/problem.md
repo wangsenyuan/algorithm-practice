@@ -78,7 +78,3 @@ Print the answer to the problem: the number of ways to divide the father's field
 ### Note
 
 The lines dividing the field can be horizontal or vertical, but they should be parallel to each other.
-
-## Status
-
-I/O and official samples are in place. `solve` is left as a TODO.

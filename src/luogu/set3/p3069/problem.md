@@ -55,7 +55,3 @@ Print one integer, the maximum length.
 ```
 
 The breeds are `2 7 3 7 7 3 7 5 7`. Removing every cow of breed `3` leaves `2 7 7 7 7 5 7`. The longest run of one breed is the four `7`s.
-
-## Status
-
-I/O and the official sample are in place. `solve` is left as a TODO.

@@ -73,7 +73,3 @@ x_q y_q
 ```
 
 三次修改的位置都是 2，高度分别是 6、5、4。
-
-## Status
-
-I/O and the official samples are in place. `solve` is left as a TODO.
